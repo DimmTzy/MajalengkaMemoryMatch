@@ -87,7 +87,7 @@ function checkMatch(){
 
     disableCards();
 
-    score += 10;
+    score += 25;
 
     matchedPairs++;
 
