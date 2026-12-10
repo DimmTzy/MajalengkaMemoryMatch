@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Majalengka Memory Match</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
         <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -28,13 +29,21 @@
         <span id="highScore">0</span>
       </div>
 
-      <button onclick="restartGame()">
-        Restart
+      <button id="restartBtn" onclick="restartGame()" disabled>
+        <i class="bi bi-arrow-repeat" aria-hidden="true"></i> Restart
       </button>
 
     </div>
 
-    <div class="game-board" id="gameBoard"></div>
+    <div class="start-screen" id="startScreen">
+      <h2>Siap Bermain?</h2>
+      <p>Cocokkan 4 pasang gambar tempat ikonik di Majalengka dalam waktu 60 detik. Semakin cepat selesai, semakin tinggi skormu!</p>
+      <button id="startBtn" class="btn-start" type="button">
+        <i class="bi bi-play-fill" aria-hidden="true"></i> Mulai
+      </button>
+    </div>
+
+    <div class="game-board" id="gameBoard" hidden></div>
 
     <div class="game-over" id="gameOver"></div>
 

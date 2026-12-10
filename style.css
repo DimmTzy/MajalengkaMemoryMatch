@@ -121,3 +121,53 @@
     }
   
   }
+  .start-screen{
+    text-align:center;
+    padding:40px 25px;
+    border-radius:15px;
+    background:linear-gradient(135deg,#eef2ff,#ecfeff);
+    border:2px dashed #b6c2f2;
+  }
+
+  .start-screen h2{
+    font-size:28px;
+    margin-bottom:12px;
+    color:#1e293b;
+  }
+
+  .start-screen p{
+    max-width:520px;
+    margin:0 auto 24px;
+    color:#475569;
+    line-height:1.6;
+  }
+
+  .btn-start{
+    padding:14px 42px;
+    font-size:20px;
+    font-weight:bold;
+    border-radius:999px;
+    background:#2316d7;
+    box-shadow:0 8px 20px rgba(35,22,215,0.35);
+    transition:transform 0.2s ease, background 0.2s ease;
+  }
+
+  .btn-start:hover{
+    background:#1a10ad;
+    color:white;
+    transform:translateY(-2px) scale(1.03);
+  }
+
+  .btn-start .bi{
+    font-size:22px;
+    vertical-align:-3px;
+  }
+
+  button:disabled{
+    opacity:0.45;
+    cursor:not-allowed;
+  }
+
+  .game-board[hidden]{
+    display:none;
+  }

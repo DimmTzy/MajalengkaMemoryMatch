@@ -14,6 +14,11 @@ const scoreText = document.getElementById("score");
 const timeText = document.getElementById("time");
 const highScoreText = document.getElementById("highScore");
 const gameOverText = document.getElementById("gameOver");
+const startScreen = document.getElementById("startScreen");
+const startBtn = document.getElementById("startBtn");
+const restartBtn = document.getElementById("restartBtn");
+
+let gameStarted = false;
 
 let firstCard = null;
 let secondCard = null;
@@ -57,6 +62,8 @@ function createBoard(){
 }
 
 function flipCard(){
+
+  if(!gameStarted) return;
 
   if(lockBoard) return;
 
@@ -199,13 +206,22 @@ function restartGame(){
 
 }
 
-createBoard();
-startTimer();
+function startGame(){
 
-window.addEventListener("load", function() {
-    const splash = document.getElementById("splash");
-    
-    this.setTimeout(function() {
-        splash.classList.add("hidden");
-    }, 3000 );
-});
+  if(gameStarted) return;
+
+  gameStarted = true;
+
+  startScreen.style.display = "none";
+
+  gameBoard.hidden = false;
+
+  restartBtn.disabled = false;
+
+  createBoard();
+
+  startTimer();
+
+}
+
+startBtn.addEventListener("click", startGame);
